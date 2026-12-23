@@ -1,1 +1,1 @@
-# hello bugs
+# hello bugs 🐛
